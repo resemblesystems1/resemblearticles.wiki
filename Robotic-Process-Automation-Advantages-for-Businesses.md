@@ -2,6 +2,8 @@ Robotic Process Automation (RPA) is the technology that allows anyone today to a
 
 Robotic Process Automation saves time and human efforts to a major extent. These tools are so effective and time saving for business processes. Some of the main features of robotic process automation are platform independence, scalability, and intelligence. There are different RPA tools available in the market and choosing one could be a challenge for any business organization.
 
+![](https://resemblesystems.com/wp-content/uploads/2019/04/RPA_Depositphotos_240089456_xl-2015-1.jpg)
+
 **Advantages of Robotic Process Automation**
 
 **Improved Analytics**
@@ -16,6 +18,8 @@ Robotic Process Automation provides improved services to processes that have a h
 It has been estimated that using robotics can cut operational costs by as much as 30-60%. Robots can operate 24/7 and taking no vacation. Robots can take over some of the manual work from humans could result in visible gains for the business. Robotic Automation can help you recover the cost within a short period of time and from then on, it is all only about gains!
 
 By automating business tasks, cost savings of nearly 30% can be achieved. Robotic process automation software also costs less than a full-time employee. Robotic Process automation increases in production at a lower cost produce obvious benefits for any manufacturer. The cost of investment can be recovered in a relatively short space of time and the gains from that point onward are exponential, to say the least.
+
+![](https://www.softwaresuggest.com/blog/wp-content/uploads/2019/04/Robotic-Process-Automation.png)
 
 **Increased Customer Satisfaction**
 Robotic Process automation has a good reputation in the market delivering a better quality of work with high accuracy and good at improving customer integration leads to increase customer and client satisfaction.
