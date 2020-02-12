@@ -10,7 +10,7 @@ Power BI is the process of evacuating and presenting data in effective and inter
  
 ### Why Big Organisations use Microsoft Power BI for Data Visualization
 
-Microsoft Power BI can help to connect different information sets, transform and clean the data into a data model and create charts or graphs to provide visuals of the data to organizations. All of these data and insights can be shared with other Power BI users within the same organization. Here are the reasons why industry experts choose Power BI to meet their self-service and enterprise business intelligence (BI) needs.
+Microsoft Power BI can help to connect different information sets, transform and clean the data into a data model and create charts or graphs to provide visuals of the data to organizations. All of these data and insights can be shared with other Power BI users within the same organization. Here are the reasons why industry experts choose Power BI to meet their self-service and  needs.
 
 Microsoft Power BI is dependent on one of the largest and fastest-growing business intelligence clouds. Power BI can create and share interactive data visualizations across global data centers, including national clouds to meet your compliance and regulation needs.
 
